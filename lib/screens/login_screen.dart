@@ -173,7 +173,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               SizedBox(height: 5),
 
                               Text(
-                                'CAR SHOWROOM APP',
+                                'Car Showroom Application',
                                 style: TextStyle(
                                   color: Colors.white,
                                   fontSize: 32,

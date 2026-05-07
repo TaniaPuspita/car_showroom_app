@@ -34,6 +34,25 @@ Aplikasi ini memiliki fitur login, lupa password, dan dashboard showroom mobil d
 
 ---
 
+## Screenshot
+
+### Login Screen
+
+![Login](assets/images/login.jpg)
+
+---
+
+### Forgot Password
+
+![Forgot](assets/images/forgot.jpg)
+
+---
+
+### Dashboard
+
+![Dashboard](assets/images/dashboard.jpg)
+
+
 ## Teknologi yang Digunakan
 
 - Flutter
