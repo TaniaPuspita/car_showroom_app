@@ -163,7 +163,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             children: [
 
                               Text(
-                                'WELCOME TO',
+                                'WELCOME TO CAR SHOWROOM',
                                 style: TextStyle(
                                   color: Colors.white,
                                   fontSize: 20,
