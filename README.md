@@ -52,6 +52,7 @@ Aplikasi ini memiliki fitur login, lupa password, dan dashboard showroom mobil d
 
 ![Dashboard](assets/images/dashboard.jpg)
 
+---
 
 ## Teknologi yang Digunakan
 
@@ -61,9 +62,79 @@ Aplikasi ini memiliki fitur login, lupa password, dan dashboard showroom mobil d
 
 ---
 
+## Struktur Folder
+
+```text
+lib/
+│
+├── main.dart
+│
+├── models/
+│   └── car_model.dart
+│
+├── screens/
+│   ├── login_screen.dart
+│   ├── forgot_password_screen.dart
+│   └── dashboard_screen.dart
+│
+├── utils/
+│   └── validators.dart
+│
+└── widgets/
+    └── custom_text_field.dart
+```
+
+---
+
 ## Cara Menjalankan Project
 
 ### 1. Clone Repository
 
 ```bash
 git clone LINK_GITHUB_KAMU
+```
+
+### 2. Masuk ke Folder Project
+
+```bash
+cd car_showroom_app
+```
+
+### 3. Install Dependency
+
+```bash
+flutter pub get
+```
+
+### 4. Jalankan Aplikasi
+
+```bash
+flutter run
+```
+
+---
+
+## Login Demo
+
+```text
+Email    : admin@test.com
+Password : Admin123
+```
+
+---
+
+## Package yang Digunakan
+
+```yaml
+dependencies:
+  flutter:
+    sdk: flutter
+```
+
+---
+
+## Author
+
+Nama  : Ni Komang Tania Puspita Sari  
+NIM   : 2401010473  
+Kelas : M
